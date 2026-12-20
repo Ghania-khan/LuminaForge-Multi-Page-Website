@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="LuminaForge — Premium digital agency specializing in web development, UI/UX design, and digital solutions.">
+  <title>LuminaForge | Premium Digital Agency</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar" role="navigation" aria-label="Main navigation">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo" aria-label="LuminaForge Home">
+        <div class="logo-icon">◈</div>
+        <span>LuminaForge</span>
+      </a>
+      <div class="nav-menu">
+        <a href="index.html" class="nav-link active">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </div>
+      <div class="nav-actions">
+        <button class="theme-toggle" aria-label="Toggle dark/light theme">
+          <span class="icon-moon">☾</span>
+          <span class="icon-sun">☀</span>
+        </button>
+        <button class="hamburger" aria-label="Open mobile menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu-overlay"></div>
+  <div class="mobile-menu" role="dialog" aria-label="Mobile navigation">
+    <div class="mobile-nav-links">
+      <a href="index.html" class="nav-link active">Home</a>
+      <a href="about.html" class="nav-link">About</a>
+      <a href="contact.html" class="nav-link">Contact</a>
+    </div>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-bg"></div>
+    <div class="floating-shapes">
+      <div class="shape"></div>
+      <div class="shape"></div>
+      <div class="shape"></div>
+      <div class="shape"></div>
+    </div>
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-text">
+          <div class="hero-badge">
+            <span class="dot"></span>
+            Available for new projects
+          </div>
+          <h1 class="hero-title">
+            Crafting Digital<br>
+            <span class="highlight">Experiences</span> That<br>
+            Define Tomorrow
+          </h1>
+          <p class="hero-desc">
+            We are LuminaForge — a premium digital agency that transforms ideas into 
+            exceptional web experiences, intuitive interfaces, and scalable software solutions.
+          </p>
+          <div class="hero-ctas">
+            <a href="contact.html" class="btn btn-primary btn-lg">Start a Project</a>
+            <a href="#services" class="btn btn-secondary btn-lg">Explore Services</a>
+          </div>
+          <div class="hero-stats">
+            <div class="hero-stat">
+              <div class="stat-number" data-count="150" data-suffix="+">0</div>
+              <div class="stat-label">Projects Delivered</div>
+            </div>
+            <div class="hero-stat">
+              <div class="stat-number" data-count="98" data-suffix="%">0</div>
+              <div class="stat-label">Client Satisfaction</div>
+            </div>
+            <div class="hero-stat">
+              <div class="stat-number" data-count="12" data-suffix="+">0</div>
+              <div class="stat-label">Years Experience</div>
+            </div>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-illustration">
+            <div class="illustration-card main">
+              <div class="icon-large">◈</div>
+              <h4>Digital Excellence</h4>
+              <p>Building the future of the web, one pixel at a time.</p>
+            </div>
+            <div class="illustration-card float-1">
+              <div class="card-mini-icon">✦</div>
+              <div class="card-mini-title">UI/UX Design</div>
+              <div class="card-mini-desc">User-centered interfaces</div>
+            </div>
+            <div class="illustration-card float-2">
+              <div class="card-mini-icon">◇</div>
+              <div class="card-mini-title">Web Development</div>
+              <div class="card-mini-desc">Modern & scalable</div>
+            </div>
+            <div class="illustration-card float-3">
+              <div class="card-mini-icon">⬡</div>
+              <div class="card-mini-title">Strategy</div>
+              <div class="card-mini-desc">Data-driven approach</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section class="section" id="services">
+    <div class="container">
+      <div class="text-center reveal" style="text-align: center;">
+        <span class="section-label">What We Do</span>
+        <h2 class="section-title">Our Core Services</h2>
+        <p class="section-desc">End-to-end digital solutions designed to elevate your brand and accelerate growth.</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card reveal reveal-delay-1">
+          <div class="service-icon">◇</div>
+          <h3>Web Development</h3>
+          <p>Custom, high-performance websites and web applications built with modern technologies and best practices.</p>
+        </div>
+        <div class="service-card reveal reveal-delay-2">
+          <div class="service-icon">✦</div>
+          <h3>UI/UX Design</h3>
+          <p>Beautiful, intuitive interfaces that users love. Research-driven design that balances aesthetics with usability.</p>
+        </div>
+        <div class="service-card reveal reveal-delay-3">
+          <div class="service-icon">⬡</div>
+          <h3>Software Development</h3>
+          <p>Robust, scalable software solutions tailored to your business needs — from MVPs to enterprise platforms.</p>
+        </div>
+        <div class="service-card reveal reveal-delay-4">
+          <div class="service-icon">◎</div>
+          <h3>Digital Solutions</h3>
+          <p>Strategic digital transformation, branding, and marketing solutions that drive measurable results.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose Us -->
+  <section class="section" style="background: var(--bg-secondary);">
+    <div class="container">
+      <div class="why-grid">
+        <div class="why-content reveal">
+          <span class="section-label">Why LuminaForge</span>
+          <h2 class="section-title">Built Different. Delivered Better.</h2>
+          <p style="color: var(--text-secondary); margin-bottom: 2rem; font-size: 1.1rem;">
+            We combine strategic thinking, design excellence, and engineering precision to deliver digital products that stand out.
+          </p>
+          <div class="why-features">
+            <div class="why-feature">
+              <div class="why-feature-icon">★</div>
+              <div>
+                <h4>Premium Quality</h4>
+                <p>Every pixel, every line of code is crafted with meticulous attention to detail.</p>
+              </div>
+            </div>
+            <div class="why-feature">
+              <div class="why-feature-icon">⚡</div>
+              <div>
+                <h4>Agile Delivery</h4>
+                <p>Fast, iterative development cycles that keep you in the loop at every stage.</p>
+              </div>
+            </div>
+            <div class="why-feature">
+              <div class="why-feature-icon">◈</div>
+              <div>
+                <h4>Client Partnership</h4>
+                <p>We treat your success as our own. Transparent communication, always.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="why-visual reveal reveal-delay-2">
+          <div class="why-image-placeholder">
+            <div class="big-icon">◈</div>
+            <h3>Excellence by Design</h3>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Process -->
+  <section class="section">
+    <div class="container">
+      <div class="text-center reveal" style="text-align: center;">
+        <span class="section-label">How We Work</span>
+        <h2 class="section-title">Our Process</h2>
+        <p class="section-desc">A proven methodology that turns ambitious ideas into polished digital products.</p>
+      </div>
+      <div class="process-timeline">
+        <div class="process-step reveal reveal-delay-1">
+          <div class="process-number">01</div>
+          <h4>Discover</h4>
+          <p>We dive deep into your goals, audience, and market to define the right strategy.</p>
+        </div>
+        <div class="process-step reveal reveal-delay-2">
+          <div class="process-number">02</div>
+          <h4>Design</h4>
+          <p>Wireframes, prototypes, and visual systems that bring your vision to life.</p>
+        </div>
+        <div class="process-step reveal reveal-delay-3">
+          <div class="process-number">03</div>
+          <h4>Develop</h4>
+          <p>Clean, performant code with rigorous testing and continuous refinement.</p>
+        </div>
+        <div class="process-step reveal reveal-delay-4">
+          <div class="process-number">04</div>
+          <h4>Deliver</h4>
+          <p>Launch, optimize, and support — ensuring long-term success and growth.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats -->
+  <section class="section stats-section">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-item reveal">
+          <div class="stat-value" data-count="150" data-suffix="+">0</div>
+          <div class="stat-label">Projects Completed</div>
+        </div>
+        <div class="stat-item reveal reveal-delay-1">
+          <div class="stat-value" data-count="80" data-suffix="+">0</div>
+          <div class="stat-label">Happy Clients</div>
+        </div>
+        <div class="stat-item reveal reveal-delay-2">
+          <div class="stat-value" data-count="25" data-suffix="+">0</div>
+          <div class="stat-label">Team Members</div>
+        </div>
+        <div class="stat-item reveal reveal-delay-3">
+          <div class="stat-value" data-count="12" data-suffix="+">0</div>
+          <div class="stat-label">Years of Excellence</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Projects -->
+  <section class="section">
+    <div class="container">
+      <div class="text-center reveal" style="text-align: center;">
+        <span class="section-label">Our Work</span>
+        <h2 class="section-title">Featured Projects</h2>
+        <p class="section-desc">A selection of recent work that showcases our expertise and creativity.</p>
+      </div>
+      <div class="projects-grid">
+        <div class="project-card reveal reveal-delay-1">
+          <div class="project-image">🌐</div>
+          <div class="project-content">
+            <div class="project-tags">
+              <span class="project-tag">Web App</span>
+              <span class="project-tag">SaaS</span>
+            </div>
+            <h3>Nova Analytics Platform</h3>
+            <p>A comprehensive analytics dashboard for enterprise data visualization and reporting.</p>
+          </div>
+        </div>
+        <div class="project-card reveal reveal-delay-2">
+          <div class="project-image">📱</div>
+          <div class="project-content">
+            <div class="project-tags">
+              <span class="project-tag">UI/UX</span>
+              <span class="project-tag">Mobile</span>
+            </div>
+            <h3>Pulse Health App</h3>
+            <p>Modern healthcare mobile experience with intuitive patient management features.</p>
+          </div>
+        </div>
+        <div class="project-card reveal reveal-delay-3">
+          <div class="project-image">✦</div>
+          <div class="project-content">
+            <div class="project-tags">
+              <span class="project-tag">E-Commerce</span>
+              <span class="project-tag">Branding</span>
+            </div>
+            <h3>Artisan Marketplace</h3>
+            <p>Premium e-commerce platform connecting artisans with global buyers.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="section" style="background: var(--bg-secondary);">
+    <div class="container">
+      <div class="text-center reveal" style="text-align: center;">
+        <span class="section-label">Testimonials</span>
+        <h2 class="section-title">What Clients Say</h2>
+        <p class="section-desc">
+          Fictional demo content for demonstration purposes.
+          <span class="demo-label">Demo</span>
+        </p>
+      </div>
+      <div class="testimonials-grid">
+        <div class="testimonial-card reveal reveal-delay-1">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">
+            "LuminaForge transformed our outdated platform into a modern, high-performing web application. Their attention to detail and communication was outstanding throughout."
+          </p>
+          <div class="testimonial-author">
+            <div class="author-avatar">SK</div>
+            <div class="author-info">
+              <h4>Sarah Kline <span class="demo-label">Demo</span></h4>
+              <p>CEO, TechNova Inc.</p>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card reveal reveal-delay-2">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">
+            "Working with this team was a game-changer. They delivered a beautiful UI/UX redesign that increased our user engagement by over 40%."
+          </p>
+          <div class="testimonial-author">
+            <div class="author-avatar">MR</div>
+            <div class="author-info">
+              <h4>Marcus Rivera <span class="demo-label">Demo</span></h4>
+              <p>Product Lead, FlowState</p>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card reveal reveal-delay-3">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">
+            "From strategy to launch, LuminaForge exceeded every expectation. Professional, creative, and genuinely invested in our success."
+          </p>
+          <div class="testimonial-author">
+            <div class="author-avatar">EL</div>
+            <div class="author-info">
+              <h4>Elena Laurent <span class="demo-label">Demo</span></h4>
+              <p>Founder, Artisan Co.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section">
+    <div class="container">
+      <div class="text-center reveal" style="text-align: center;">
+        <span class="section-label">FAQ</span>
+        <h2 class="section-title">Frequently Asked Questions</h2>
+      </div>
+      <div class="faq-list reveal">
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            What services does LuminaForge offer?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              We specialize in web development, UI/UX design, custom software development, and comprehensive digital solutions including branding and strategy consulting.
+            </div>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            How long does a typical project take?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              Project timelines vary based on scope and complexity. A typical website redesign takes 6–10 weeks, while larger web applications may take 3–6 months. We provide detailed timelines during discovery.
+            </div>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            Do you work with startups and enterprises?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              Absolutely. We partner with startups, scale-ups, and established enterprises. Our flexible engagement models adapt to your budget and growth stage.
+            </div>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            What is your design and development process?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              We follow a four-phase process: Discover, Design, Develop, and Deliver. Each phase includes client collaboration, iterative feedback, and quality assurance checkpoints.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Final CTA -->
+  <section class="section cta-section">
+    <div class="container">
+      <div class="cta-box reveal">
+        <h2>Ready to Build Something Extraordinary?</h2>
+        <p>Let's discuss your project and explore how LuminaForge can bring your vision to life.</p>
+        <a href="contact.html" class="btn btn-primary btn-lg">Get in Touch</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo">
+            <div class="logo-icon">◈</div>
+            <span>LuminaForge</span>
+          </a>
+          <p>A premium digital agency crafting exceptional web experiences, intuitive interfaces, and scalable software solutions for ambitious brands.</p>
+          <div class="footer-social">
+            <a href="#" class="social-link" aria-label="Twitter (placeholder)">𝕏</a>
+            <a href="#" class="social-link" aria-label="LinkedIn (placeholder)">in</a>
+            <a href="#" class="social-link" aria-label="GitHub (placeholder)">⌥</a>
+            <a href="#" class="social-link" aria-label="Dribbble (placeholder)">◎</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Services</h4>
+          <div class="footer-links">
+            <a href="#services">Web Development</a>
+            <a href="#services">UI/UX Design</a>
+            <a href="#services">Software Development</a>
+            <a href="#services">Digital Solutions</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <div class="footer-contact-item">
+            <span class="icon">✉</span>
+            <span>hello@luminaforge.demo</span>
+          </div>
+          <div class="footer-contact-item">
+            <span class="icon">📍</span>
+            <span>123 Innovation Drive, Tech City</span>
+          </div>
+          <div class="footer-contact-item">
+            <span class="icon">🕐</span>
+            <span>Mon–Fri: 9:00 AM – 6:00 PM</span>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span class="current-year">2026</span> LuminaForge. All rights reserved. Demo website for internship task.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button class="back-to-top" aria-label="Back to top">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
